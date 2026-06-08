@@ -1,0 +1,253 @@
+/* 1. RESETEO BÁSICO Y VARIABLES DE COLOR */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --bg-color: #0d0b0e;        /* Fondo oscuro profundo */
+            --card-bg: #161219;         /* Fondo de las tarjetas un poco más claro */
+            --accent-color: #ff4a75;    /* Rosa neón / Amor */
+            --text-main: #f3eff5;       /* Blanco suave para que no canse la vista */
+            --text-muted: #a39fa6;      /* Gris para textos secundarios */
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            font-family: 'Montserrat', sans-serif;
+            line-height: 1.7;
+            padding: 20px;
+        }
+
+        /* Centrar todo el contenedor principal con un ancho máximo estético */
+        main {
+            max-width: 650px;
+            margin: 0 auto;
+            padding-bottom: 60px;
+        }
+
+        /* 2. HEADER - El título principal impactante */
+        header {
+            text-align: center;
+            padding: 60px 20px 40px 20px;
+        }
+
+        header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.2rem;
+            font-style: italic;
+            color: var(--accent-color);
+            letter-spacing: 2px;
+            text-shadow: 0 0 15px rgba(255, 74, 117, 0.4);
+        }
+
+        /* 3. SECCIÓN MAIN (Tus primeros 4 bloques) */
+        .main {
+            display: flex;
+            flex-direction: column;
+            gap: 30px; /* Separación limpia entre cartas */
+        }
+
+        /* Tarjetas flotantes para cada tema */
+        article {
+            background-color: var(--card-bg);
+            border: 1px solid rgba(255, 74, 117, 0.1);
+            border-radius: 16px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            transition: transform 0.3s ease;
+        }
+
+        /* Pequeño efecto visual cuando pasas el mouse */
+        article:hover {
+            transform: translateY(-5px);
+            border-color: rgba(255, 74, 117, 0.3);
+        }
+
+        /* Títulos de cada artículo */
+        article h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-style: italic;
+            color: var(--text-main);
+            margin-bottom: 15px;
+            border-bottom: 1px solid rgba(255, 74, 117, 0.2);
+            padding-bottom: 8px;
+        }
+
+        /* Subtítulos pequeños (ej. "jejeje, now talking seriously") */
+        article h3 {
+            font-size: 1rem;
+            color: var(--accent-color);
+            margin: 20px 0 10px 0;
+            font-weight: 600;
+        }
+
+        /* Párrafos de texto */
+        article p {
+            color: var(--text-muted);
+            font-size: 1rem;
+            margin-bottom: 15px;
+        }
+
+        /* Resaltar el primer párrafo introductorio de cada tarjeta */
+        article p:first-of-type {
+            color: var(--text-main);
+            font-weight: 300;
+        }
+
+        /* 4. CONTROL DE LA IMAGEN (Clave para que no se rompa el diseño) */
+        article img {
+            width: 100%;
+            max-height: 450px;
+            object-fit: cover; /* Hace que la foto se adapte sin deformarse */
+            border-radius: 12px;
+            margin-top: 10px;
+            border: 2px solid rgba(255, 74, 117, 0.2);
+        }
+
+        /* 5. SECCIÓN MAIN2 - El gran cierre del año */
+        .main2 {
+            margin-top: 50px;
+            background: linear-gradient(135deg, #25121e 0%, #120710 100%);
+            border: 2px solid var(--accent-color);
+            border-radius: 16px;
+            padding: 40px 30px;
+            text-align: center;
+            box-shadow: 0 0 30px rgba(255, 74, 117, 0.2);
+        }
+
+        .main2 h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            font-style: italic;
+            color: var(--accent-color);
+            margin-bottom: 20px;
+            text-shadow: 0 0 10px rgba(255, 74, 117, 0.3);
+        }
+
+        .main2 p {
+            color: var(--text-main);
+            font-size: 1.05rem;
+            line-height: 1.8;
+            font-weight: 300;
+        }
+
+        /* ESTILO PARA EL ENLACE DE LA GALERÍA (BOTÓN) */
+header a {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 24px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--text-main);
+    text-decoration: none; /* Le quita el subrayado feo por defecto */
+    border: 1px solid rgba(255, 74, 117, 0.4);
+    border-radius: 50px; /* Bordes completamente redondeados estilo píldora */
+    background-color: rgba(255, 74, 117, 0.05);
+    transition: all 0.3s ease; /* Transición suave para el efecto hover */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Efecto cuando ella pase el mouse o toque el botón */
+header a:hover {
+    color: #ffffff;
+    background-color: var(--accent-color); /* Se ilumina con el rosa neón */
+    border-color: var(--accent-color);
+    transform: translateY(-2px); /* Pequeño salto hacia arriba */
+    box-shadow: 0 0 15px rgba(255, 74, 117, 0.4); /* Efecto de brillo neón */
+}
+
+/* ===================================================
+   ESTILO EXÓTICO Y CHIMBA PARA EL CIERRE EN FRANCÉS 
+   =================================================== */
+.ily {
+    margin-top: 40px;
+    padding: 40px 20px;
+    text-align: center;
+    background: radial-gradient(circle at center, #1f0f1a 0%, #0d0b0e 100%);
+    border: 1px solid rgba(255, 74, 117, 0.2);
+    border-radius: 20px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: inset 0 0 20px rgba(255, 74, 117, 0.05), 0 10px 30px rgba(0, 0, 0, 0.6);
+}
+
+/* El texto en francés con estilo de alta gama */
+.ily p {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.3rem;
+    font-weight: 600;
+    letter-spacing: 5px; /* Espaciado elegante entre letras */
+    color: #ffffff;
+    line-height: 1.8;
+    text-shadow: 0 0 8px rgba(255, 74, 117, 0.6), 
+                 0 0 20px rgba(255, 74, 117, 0.3);
+    position: relative;
+    z-index: 2;
+}
+
+/* Un toque extra: un corazón sutil que decora el fondo de la caja */
+.ily::before {
+    content: "♥";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 8rem;
+    color: rgba(255, 74, 117, 0.03); /* Casi invisible, muy elegante */
+    z-index: 1;
+}
+
+/* Efecto Hover: Cuando ella pase el dedo o el mouse, la caja cobra vida */
+.ily:hover {
+    border-color: var(--accent-color);
+    box-shadow: inset 0 0 30px rgba(255, 74, 117, 0.1), 0 0 25px rgba(255, 74, 117, 0.3);
+    transition: all 0.5s ease;
+}
+
+.ily:hover p {
+    color: var(--accent-color);
+    text-shadow: 0 0 12px rgba(255, 74, 117, 0.8), 0 0 30px rgba(255, 74, 117, 0.5);
+    transition: all 0.5s ease;
+}
+
+/* BOTÓN FLOTANTE DE MÚSICA */
+#music-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 1000; /* Asegura que siempre esté por encima de todo */
+    background-color: var(--card-bg);
+    color: var(--text-main);
+    border: 1px solid rgba(255, 74, 117, 0.4);
+    padding: 12px 20px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    transition: all 0.3s ease;
+}
+
+#music-btn:hover {
+    border-color: var(--accent-color);
+    box-shadow: 0 0 15px rgba(255, 74, 117, 0.4);
+    transform: scale(1.05);
+}
+
+/* Estilo cuando la música está sonando */
+#music-btn.playing {
+    background-color: var(--accent-color);
+    color: #ffffff;
+    border-color: var(--accent-color);
+    box-shadow: 0 0 15px rgba(255, 74, 117, 0.5);
+}

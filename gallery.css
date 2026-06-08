@@ -1,0 +1,170 @@
+/* 1. RESETEO BÁSICO Y VARIABLES DE COLOR */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --bg-color: #0d0b0e;        /* Fondo oscuro profundo idéntico al anterior */
+    --card-bg: #161219;         /* Fondo de las tarjetas */
+    --accent-color: #ff4a75;    /* Rosa neón / Amor */
+    --text-main: #f3eff5;       /* Blanco suave */
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    font-family: 'Montserrat', sans-serif;
+    line-height: 1.7;
+    padding: 20px;
+}
+
+/* CONTAINER PRINCIPAL */
+main {
+    max-width: 1000px; /* Más ancho para que quepan varias fotos en fila */
+    margin: 0 auto;
+    padding-bottom: 60px;
+}
+
+/* HEADER - El título de la galería */
+header {
+    text-align: center;
+    padding: 60px 20px 40px 20px;
+}
+
+header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    font-style: italic;
+    color: var(--accent-color);
+    letter-spacing: 1px;
+    text-shadow: 0 0 15px rgba(255, 74, 117, 0.4);
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* 2. CUADRÍCULA DE LA GALERÍA (GALLERY GRID) */
+/* Usamos Flexbox con Wrap para cumplir con el enfoque KISS de manera responsiva */
+.gallery-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+/* TARJETAS DE FOTOS */
+.photo-card {
+    background-color: var(--card-bg);
+    border: 1px solid rgba(255, 74, 117, 0.1);
+    border-radius: 12px;
+    padding: 12px;
+    width: calc(33.333% - 14px); /* Divide el espacio en 3 columnas en pantallas de PC */
+    min-width: 250px; /* Si la pantalla es pequeña (celular), se acomodan a 1 o 2 columnas solas */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+/* Efecto hover fino */
+.photo-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(255, 74, 117, 0.4);
+}
+
+/* CONTROL DE LAS IMÁGENES INTERNAS */
+.photo-card img {
+    width: 100%;
+    height: 300px; /* Forzamos una altura fija para que la cuadrícula se vea perfectamente alineada y simétrica */
+    object-fit: cover; /* Evita que las imágenes se estiren o se deformen; hace un recorte inteligente */
+    border-radius: 8px;
+    border: 1px solid rgba(255, 74, 117, 0.1);
+}
+
+header a {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 24px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--text-main);
+    text-decoration: none; /* Le quita el subrayado feo por defecto */
+    border: 1px solid rgba(255, 74, 117, 0.4);
+    border-radius: 50px; /* Bordes completamente redondeados estilo píldora */
+    background-color: rgba(255, 74, 117, 0.05);
+    transition: all 0.3s ease; /* Transición suave para el efecto hover */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Efecto cuando ella pase el mouse o toque el botón */
+header a:hover {
+    color: #ffffff;
+    background-color: var(--accent-color); /* Se ilumina con el rosa neón */
+    border-color: var(--accent-color);
+    transform: translateY(-2px); /* Pequeño salto hacia arriba */
+    box-shadow: 0 0 15px rgba(255, 74, 117, 0.4); /* Efecto de brillo neón */
+}
+
+/* ESTILO PARA EL CIERRE DE LA EXPOSICIÓN */
+.gallery-footer {
+    text-align: center;
+    margin-top: 50px;
+    padding: 30px 20px;
+    border-top: 1px dashed rgba(255, 74, 117, 0.3); /* Una línea sutil de separación */
+}
+
+.gallery-footer p {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    font-style: italic;
+    color: var(--text-main);
+    letter-spacing: 1px;
+    /* Un brillo neón muy suave para que resalte en la oscuridad */
+    text-shadow: 0 0 10px rgba(255, 74, 117, 0.3); 
+    
+    /* Animación sutil por si quieres que tenga un toque extra */
+    transition: color 0.3s ease;
+}
+
+/* Si ella pasa el mouse o toca el texto, se ilumina más con el color rosa */
+.gallery-footer p:hover {
+    color: var(--accent-color);
+    text-shadow: 0 0 15px rgba(255, 74, 117, 0.6);
+}
+
+/* BOTÓN FLOTANTE DE MÚSICA */
+#music-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 1000; /* Asegura que siempre esté por encima de todo */
+    background-color: var(--card-bg);
+    color: var(--text-main);
+    border: 1px solid rgba(255, 74, 117, 0.4);
+    padding: 12px 20px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    transition: all 0.3s ease;
+}
+
+#music-btn:hover {
+    border-color: var(--accent-color);
+    box-shadow: 0 0 15px rgba(255, 74, 117, 0.4);
+    transform: scale(1.05);
+}
+
+/* Estilo cuando la música está sonando */
+#music-btn.playing {
+    background-color: var(--accent-color);
+    color: #ffffff;
+    border-color: var(--accent-color);
+    box-shadow: 0 0 15px rgba(255, 74, 117, 0.5);
+}

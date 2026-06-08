@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Gallery of My Princess</title>
+    <link rel="shortcut icon" href="img/corazon.png" type="image/x-icon">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,600;1,300&family=Playfair+Display:ital,wght@1,600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="gallery.css">
+</head>
+<body>
+    <header>
+        <h1>And this, ladies and gentlemen, is why I am in love with this princess</h1>
+        
+        <a href="index.html">Back</a>
+    </header>
+
+    <main>
+        <div class="gallery-grid">
+            <div class="photo-card">
+                <img src="img/img1.jpg" alt="Princess photo 1">
+            </div>
+            <div class="photo-card">
+                <img src="img/img2.jpg" alt="Princess photo 2">
+            </div>
+            <div class="photo-card">
+                <img src="img/img3.jpg" alt="Princess photo 3">
+            </div>
+            <div class="photo-card">
+                <img src="img/img4.jpg" alt="Princess photo 4">
+            </div>
+            <div class="photo-card">
+                <img src="img/img5.jpg" alt="Princess photo 5">
+            </div>
+            <div class="photo-card">
+                <img src="img/img6.jpg" alt="Princess photo 6">
+            </div>
+            <div class="photo-card">
+                <img src="img/img7.jpg" alt="Princess photo 7">
+            </div>
+            <div class="photo-card">
+                <img src="img/img8.jpg" alt="Princess photo 8">
+            </div>
+            <div class="photo-card">
+                <img src="img/img9.jpg" alt="Princess photo 9">
+            </div>
+            <div class="photo-card">
+                <img src="img/img10.jpg" alt="Princess photo 10">
+            </div>
+            <div class="photo-card">
+                <img src="img/img11.jpg" alt="Princess photo 11">
+            </div>
+            <div class="photo-card">
+                <img src="img/img12.jpg" alt="Princess photo 12">
+            </div>
+            <div class="photo-card">
+                <img src="img/img13.jpg" alt="Princess photo 13">
+            </div>
+            <div class="photo-card">
+                <img src="img/img14.jpg" alt="Princess photo 14">
+            </div>
+            <div class="photo-card">
+                <img src="img/img15.jpg" alt="Princess photo 15">
+            </div>
+            <div class="photo-card">
+                <img src="img/img16.jpg" alt="Princess photo 16">
+            </div>
+            <div class="photo-card">
+                <img src="img/img17.jpg" alt="Princess photo 17">
+            </div>
+        </div>
+        <div class="gallery-footer">
+            <p>She is gorgeous, right?</p>
+        </div>
+
+        <audio id="bg-music" src="music/Mac Miller - Congratulations __ Sub Español _ Lyrics(MP3_160K).mp3" loop></audio>
+
+        <button id="music-btn" onclick="toggleMusic()">🎵 Play Music</button>
+    </main>
+
+    <script>
+        function toggleMusic() {
+            var music = document.getElementById("bg-music");
+            var btn = document.getElementById("music-btn");
+            
+            if (music.paused) {
+                music.play();
+                btn.innerHTML = "⏸️ Pause Music";
+                btn.classList.add("playing");
+            } else {
+                music.pause();
+                btn.innerHTML = "🎵 Play Music";
+                btn.classList.remove("playing");
+            }
+        }
+    </script>
+</body>
+</html>

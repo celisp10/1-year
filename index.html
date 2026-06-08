@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy one year</title>
+    <link rel="shortcut icon" href="img/corazon.png" type="image/x-icon">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>SYANNA, MY WORLD IN MY HEART</h1>
+
+        <a href="gallery.html">Gallery</a>
+    </header>
+
+    <main>
+        <section class="main">
+            <article>
+                <h2>Why do I love this pretty girl?</h2>
+                <p>It must have an easy answer: Because she is an amazing girl, but if my heart was the one who was talking he would say:</p>
+                <!-- Correcciones: "God", "I", "happiness", "isn't", "girl", "about" -->
+                <p>She is the girl who saved me, she is the girl who I was asking for to God, the girl I ever wanted, the girl who makes me feel loved, the girl who gives me peace, love, happiness. This girl isn't just special, is amazing, is so damn pretty, is the girl who makes me forget about everyone, she is just damn perfect.</p>
+            </article>
+
+            <article>
+                <h2>What makes Syanna special?</h2>
+
+                <!-- Corrección: "masterpiece" -->
+                <p>Bruhhh, just look at this masterpiece</p>
+                <img src="img/img11.jpg" alt="My pretty Baby">
+
+                <h3>jejeje, now talking seriously</h3>
+                <!-- Correcciones: "obviously", "taught", "I", "describe" -->
+                <p>Besides we obviously can see how pretty she is, she has an amazing soul, a sweet heart, she is a super kind person. She taught me many things, and I don't even have words to describe everything I feel for her.</p>
+            </article>
+
+            <article>
+                <h2>Letter</h2>
+                <!-- Correcciones: "I'm", "everyday", "you're", "light", "diamond", "everything", "you're" -->
+                <p>Baby, I know I'm not the best, I know I'm not amazing, I know I'm not incredible, but, let me tell you that I love you a lot, that what you make me feel everyday is indescribable, I just don't have words for this, I'm just glad and happy for having you, you're literally an angel for me, you're my niña bonita, the niña who makes my eyes light up just with a pic of you, you aint just a person else in my life, you're my precious diamond, my everything. I hope this gonna last forever, because I want everything with you my girl, LITERALLY. I hope you're happy, relaxed and enjoying everything with me.</p>
+            </article>
+
+            <article>
+                <h2>IM SORRY THO</h2>
+                <!-- Correcciones: "I", "THAT", "I", "I'm", "I'll", "believe", "maybe" -->
+                <p>I know sometimes I fail, IM SO SORRY FOR THAT, but I can't help it, I'm a jealous guy like Mac Miller says, you're mine and of course I'll get jealous and even mad for some stuff, but it doesn't mean I don't believe on you, it doesn't mean I don't love you or something like that, I'm just taking care of you, maybe not in the best way, but it is what is happening my baby.</p>
+            </article>
+        </section>
+
+        <section class="main2">
+            <!-- Corrección: "princess" -->
+            <h2>Happy 1 year my princess</h2>
+            <!-- Correcciones: "It's", "arguments", "stories", "everything", "appreciate", "loyalty", "don't", "believe" -->
+            <p>It's been a 1 fucking year and I can't be more impressed, happy and surprised, 1 year of love, of arguments jajaja, stories, and over everything: wanting everything with you, nothing changed, the opposite, every day I love you more, I appreciate you, I want you more, because every time I needed you, you were there for me, giving me love, loyalty and peace, if it wasn't for you, I could never resist all this shit, so I gotta say thank you so much Syanna. I'm doing all this stuff drunk and here we say: drunk people don't lie, and believe me, it can't be more real. I LOVE YOU A LOT MY LITTLE AND PRETTY MOMMY. LETS GO FOR MORE YEARS TOGETHER, FRRRRR. I'm sorry because I know this isn't an incredible gift, but I'm terrible writing, so, I hipe you'll like this my baby</p>
+        </section>
+
+        <section class="ily">
+            <p>JE T'AIME DE TOUT MON CŒUR, MA PRINCESSE</p>
+        </section>
+
+        <audio id="bg-music" src="music/Mac Miller - Congratulations __ Sub Español _ Lyrics(MP3_160K).mp3" loop></audio>
+
+        <button id="music-btn" onclick="toggleMusic()">🎵 Play Music</button>
+    </main>
+
+    <script>
+        function toggleMusic() {
+            var music = document.getElementById("bg-music");
+            var btn = document.getElementById("music-btn");
+            
+            if (music.paused) {
+                music.play();
+                btn.innerHTML = "⏸️ Pause Music";
+                btn.classList.add("playing");
+            } else {
+                music.pause();
+                btn.innerHTML = "🎵 Play Music";
+                btn.classList.remove("playing");
+            }
+        }
+    </script>
+</body>
+</html>
